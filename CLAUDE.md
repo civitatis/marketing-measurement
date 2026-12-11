@@ -34,6 +34,7 @@ Evolucionar la medición de marketing de Civitatis desde un modelo de atribució
 
 ## Trabajo previo de la empresa externa
 - Es un **prototipo de referencia**, no la base del código: el modelo, el experimentador y el allocator serán nuevos e innovaremos sobre ello.
+- El equipo de marketing tiene un modelo in-house propio (basado en Meridian). Tampoco es la base de este repo: es una idea más de referencia, y solo se usará si lo comparten.
 - Lo que sí debe **coincidir** son las fuentes de datos a las que se conectaba, para poder comparar resultados.
 - Los documentos originales viven en el Drive compartido del equipo, **no en este repo**. En el repo solo se versionan resúmenes propios en `docs/contexto/` (ver `docs/contexto/README.md`).
 - Nunca enlazar desde este fichero a rutas que solo existan en el equipo de una persona. Las copias locales de originales van en `docs/externo/`, que está en `.gitignore`.

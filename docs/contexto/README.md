@@ -3,9 +3,16 @@
 Notas propias (versionadas) destiladas de la documentación del trabajo con la empresa externa.
 Los originales **no** están en este repo: viven en el Drive compartido del equipo.
 
-- Originales: <!-- enlace a la carpeta de Drive compartida -->
+- Originales: [Seguimiento T2o (Drive compartido)](https://drive.google.com/drive/folders/1Jwbt7pgvBsdOdwUJEbJeR6Bk4hESK-UA)
 - Cada nota indica en su cabecera de qué documento original sale (nombre + enlace al Drive).
 - Las notas resumen lo que nos interesa; no copian los documentos.
 
 ## Índice
-<!-- Añadir aquí cada nota: fichero, tema, documento de origen -->
+- [`fuentes_datos.md`](fuentes_datos.md): tablas de BigQuery y otras fuentes que usaba el prototipo. Origen: `tablas_bq_compartidas_t2o.xlsx`, informe de estado de sept 2025.
+- [`resumen_trabajo_externo.md`](resumen_trabajo_externo.md): metodología de MMM, atribución y budget allocator, y hallazgos. Origen: documentos de las carpetas "Atribución, MMM y Budget Allocator" y "Explicación modelos".
+
+## Estructura del Drive (para localizar originales)
+- `Atribución, MMM y Budget Allocator/`: informes de MMM (España dic 2025 y feb 2026, México y Brasil mayo 2026), metodología de atribución y grabaciones de las sesiones.
+- `Explicación modelos/`: presentación de BA, MMM e incrementalidad (ene 2026) y notas de la reunión.
+- `Incrementalidad Marca/` e `Incrementalidad Social/`: análisis de incrementalidad (pendientes de revisar).
+- Sueltos: Seguimiento Budget Allocator (hoja), planificación de julio 2025, comparativa T2O vs in-house (junio 2026) y la lista de tablas de BigQuery compartidas.
