@@ -32,5 +32,12 @@ Evolucionar la medición de marketing de Civitatis desde un modelo de atribució
 ## Estructura
 <!-- Completar cuando se defina. Previsto: una carpeta por pieza (mmm/, experimentacion/, allocator/) y docs/ para la documentación heredada de la empresa externa. -->
 
+## Trabajo previo de la empresa externa
+- Es un **prototipo de referencia**, no la base del código: el modelo, el experimentador y el allocator serán nuevos e innovaremos sobre ello.
+- Lo que sí debe **coincidir** son las fuentes de datos a las que se conectaba, para poder comparar resultados.
+- Los documentos originales viven en el Drive compartido del equipo, **no en este repo**. En el repo solo se versionan resúmenes propios en `docs/contexto/` (ver `docs/contexto/README.md`).
+- Nunca enlazar desde este fichero a rutas que solo existan en el equipo de una persona. Las copias locales de originales van en `docs/externo/`, que está en `.gitignore`.
+- No copiar documentos de la empresa externa al repo ni citarlos extensamente: resumir con palabras propias e indicar el documento de origen.
+
 ## Contexto
-<!-- Pendiente de recibir la documentación de la empresa externa. Enlazar aquí con @docs/... cuando esté en el repo. -->
+@docs/contexto/README.md
