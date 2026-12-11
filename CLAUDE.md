@@ -29,6 +29,12 @@ Evolucionar la medición de marketing de Civitatis desde un modelo de atribució
 - Si un resultado no cuadra con la referencia (p. ej. el last click actual o las cifras de negocio), decirlo antes de seguir.
 - No inventar datos, parámetros ni supuestos del modelo: si falta información, preguntar.
 
+## Arquitectura y stack
+- Python. Motor inicial de MMM: **Meridian**, siempre detrás de un adaptador propio; el resto del código no debe depender de él. XGBoost como benchmark.
+- El allocator solo lee curvas de respuesta; los experimentos se guardan en formato propio. Detalle y decisiones abiertas en @docs/arquitectura.md.
+- Antes de escribir código que use Meridian, leer su documentación vigente: no asumir su API de memoria.
+- El equipo mantenedor es de perfil de datos clásico: priorizar claridad, diagnósticos automáticos y resultados en términos de negocio.
+
 ## Estructura
 <!-- Completar cuando se defina. Previsto: una carpeta por pieza (mmm/, experimentacion/, allocator/) y docs/ para la documentación heredada de la empresa externa. -->
 
