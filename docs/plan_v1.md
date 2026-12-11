@@ -6,7 +6,11 @@ Estado: **borrador para validar** (11 dic 2026). Lo marcado como *decisión* nec
 Una primera versión de las tres piezas (modelo, experimentación, allocator), mejor que lo existente, con **criterios de evaluación definidos de antemano** para poder iterar con datos y no con impresiones.
 
 ## Mercado piloto
-**España** (propuesta): es donde hay más historia y donde existen ya los tres puntos de comparación (last click, T2O y el modelo del equipo de marketing). *Decisión: confirmar.*
+**España** (confirmado, 11 dic 2026): es donde hay más historia y donde existen ya los tres puntos de comparación (last click, T2O y el modelo del equipo de marketing).
+
+## KPI
+**Confirmado (11 dic 2026):** `nr_financiero` **total** del negocio en España como KPI principal, con las **reservas** (número) como lectura de contraste. Es la misma métrica que usan last click, T2O y el modelo de marketing, lo que permite comparar el reparto de crédito.
+Por comprobar en datos: qué fecha lleva el NR (reserva o servicio), si el dato se corrige con retraso (cancelaciones) y cómo tratar orgánico, afiliados y retención (controles frente a otras variables de tratamiento).
 
 ## Pieza 1 · Modelo MMM
 **Base:** Meridian detrás de nuestro adaptador (ver `arquitectura.md`), datos semanales (semana de lunes), desde enero de 2024.
@@ -16,7 +20,7 @@ Una primera versión de las tres piezas (modelo, experimentación, allocator), m
 |---|---|
 | Prior de ROI igual para todos los canales | Priors por canal, justificados y documentados; sensibilidad a los priors |
 | Sin estacionalidad ni festivos explícitos | Controles de estacionalidad, festivos/eventos y búsquedas (demanda) |
-| KPI mezclado (paid en last click frente a total) | KPI único y coherente (*decisión: ¿NR total con los no pagados como controles, o NR paid?*) |
+| KPI mezclado (paid en last click frente a total) | KPI único y coherente: NR financiero total (ver sección KPI) |
 | Contribución mayor que el KPI y baseline negativo | Chequeo automático de coherencia; si falla, el modelo no se acepta |
 | 2 cadenas, sin diagnósticos | Más cadenas y reporte de R-hat y ESS |
 | Solo ajuste sobre datos de entrenamiento | Validación con **holdout temporal** (últimas semanas) y estabilidad entre reajustes |
@@ -52,8 +56,7 @@ Una primera versión de las tres piezas (modelo, experimentación, allocator), m
 5. **Calibración e iteración:** incorporar resultados de experimentos, reajustar y reevaluar.
 
 ## Decisiones pendientes
-- Mercado piloto.
-- KPI y periodo de entrenamiento y holdout.
+- Periodo de entrenamiento y holdout.
 - Dónde se ejecuta (infraestructura en la nube).
 - Desglose regional de reservas (para experimentos geográficos).
 - Quién en marketing aprueba y ejecuta los experimentos.

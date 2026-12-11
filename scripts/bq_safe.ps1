@@ -1,8 +1,10 @@
-param(
+﻿param(
   [Parameter(Mandatory=$true)][string]$Sql,
   # Solo con autorización explícita de Paula para esa query concreta: sube el tope de 3 GB a 5 GB
   [switch]$Autorizado
 )
+
+$env:CLOUDSDK_ACTIVE_CONFIG_NAME = "marketing-measurement"
 
 $Project   = "data-mart-370422"
 $Limit     = 3000000000
