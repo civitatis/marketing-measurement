@@ -10,3 +10,4 @@ __pycache__/
 
 # Copias locales de documentación externa (originales en Drive, no se versionan)
 docs/externo/
+bq_audit.log

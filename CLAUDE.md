@@ -29,6 +29,17 @@ Evolucionar la medición de marketing de Civitatis desde un modelo de atribució
 - Si un resultado no cuadra con la referencia (p. ej. el last click actual o las cifras de negocio), decirlo antes de seguir.
 - No inventar datos, parámetros ni supuestos del modelo: si falta información, preguntar.
 
+## Reglas BigQuery (proyecto `data-mart-370422`)
+- Solo ejecutar BigQuery con: `powershell -ExecutionPolicy Bypass -File ./scripts/bq_safe.ps1 -Sql "QUERY"`. Nunca usar `bq` ni `gcloud` directamente. El script usa las credenciales ya configuradas en la máquina; nunca leer ni tocar credenciales.
+- Solo lectura: únicamente `SELECT` o `WITH`. Nunca DDL/DML, ni crear tablas, vistas o exports.
+- Prohibido `SELECT *`: indicar columnas y filtrar siempre por fecha o partición.
+- Menos de 3 GB: se lanza sola. Con 3 GB o más: parar y pedir autorización explícita a Paula (`-Autorizado` sube el tope a 5 GB solo para esa query; con 5 GB o más se para siempre).
+- Máximo 10 queries por tarea; si hace falta más, preguntar. Máximo 100 filas de salida.
+- Solo datos agregados: nada de emails, nombres ni IDs de cliente a nivel fila.
+- Tras cada query, informar de qué se lanzó, bytes procesados y resultado clave. Cada query queda en `bq_audit.log` (no versionado).
+- Si hay error de permisos, no buscar rodeos ni pedir más permisos: avisar a Paula.
+- Si un resultado no cuadra con la referencia, decirlo antes de seguir.
+
 ## Arquitectura y stack
 - Python. Motor inicial de MMM: **Meridian**, siempre detrás de un adaptador propio; el resto del código no debe depender de él. XGBoost como benchmark.
 - El allocator solo lee curvas de respuesta; los experimentos se guardan en formato propio. Detalle y decisiones abiertas en @docs/arquitectura.md.

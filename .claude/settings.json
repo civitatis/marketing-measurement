@@ -3,13 +3,18 @@
     "allow": [
       "Bash(git status:*)",
       "Bash(git diff:*)",
-      "Bash(git log:*)"
+      "Bash(git log:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File ./scripts/bq_safe.ps1:*)"
     ],
     "deny": [
+      "Bash(bq:*)",
+      "Bash(gcloud:*)",
       "Read(./.env)",
       "Read(./.env.*)",
       "Read(./.secrets/**)",
-      "Read(~/.secrets/**)"
+      "Read(~/.secrets/**)",
+      "Edit(./scripts/bq_safe.ps1)",
+      "Write(./scripts/bq_safe.ps1)"
     ]
   }
 }

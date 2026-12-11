@@ -17,6 +17,16 @@
 | `data-marketing-390307.analytics_ga4` | Dataset de GA4 completo, para consultas de soporte y validación de canales y sesiones | Continuo |
 | `data-mart-370422.dbt__data_mart` (afiliados, catálogo) | Tablas subyacentes de las vistas compartidas en `data-initiative` | Continuo |
 
+## Tablas usadas por el modelo in-house de marketing
+> Origen: notebook de Argentina (ver `modelo_inhouse_mkt.md`). Mismas fuentes de fondo, con rutas distintas a las de T2O.
+
+| Tabla | Uso |
+|---|---|
+| `data-mart-370422.dbt__data_mart.admin_dentsu` | Inversión (`cost`) y `nr_financiero` por canal y semana (lunes). **Pregunta abierta:** ¿es equivalente a `Dentsu_campaign_data.Admin_tableau`? |
+| `data-initiative.data.metricas_reservas_canales` | NR de canales no pagados (orgánico, afiliados, retención), por país |
+| `data-marketing-390307` (export de GA4) | Recorridos de compra para la atribución |
+| `data-initiative.mmm_civitatis.*` | Salidas del modelo (se escriben con sufijo de mercado) |
+
 ## Otras fuentes del MMM de España (informe de sept 2025)
 - **Competencia:** inversión por medio (InfoAdex, repartida por semanas), impresiones y clics (AdJinn) y GRPs (Kantar, sin datos de competencia). Competidores: GetYourGuide, Viator, Buendía Tours, GuruWalk, Tiqets.
 - **Demanda / búsquedas:** Google Trends + Keyword Planner combinados mediante una herramienta propia del proveedor (Vimana): más de 100 keywords, España y CCAA, actualización semanal en BigQuery.
